@@ -1,0 +1,21 @@
+ERR5.BAS line 6: F1: 2 argument(s) expected
+  z = f1(1)
+ERR5.BAS line 7: LEN: an argument expected
+  z = LEN()
+ERR5.BAS line 8: MID$: arguments expected
+  z = MID$("a")
+ERR5.BAS line 8: type mismatch
+  z = MID$("a")
+ERR5.BAS line 9: INSTR: arguments expected
+  z = INSTR()
+ERR5.BAS line 10: FRE: one argument expected
+  z = FRE()
+ERR5.BAS line 11: OSVAR: a constant expected
+  z = OSVAR(z)
+ERR5.BAS line 12: SADD: one argument expected
+  z = SADD()
+ERR5.BAS line 13: STR$: one argument expected
+  w$ = STR$()
+ERR5.BAS line 14: S1: 1 argument(s) expected
+  s1 1, 2
+10 error(s): no ERR5.OBJ
